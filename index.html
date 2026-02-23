@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nina - Mis Proyectos de 7mo</title>
+    
+    <meta name="robots" content="noindex, nofollow">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primario: #6c5ce7; /* Violeta moderno */
+            --secundario: #00cec9; /* Turquesa */
+            --fondo: #f9f9fb;
+            --texto: #2d3436;
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background-color: var(--fondo);
+            color: var(--texto);
+        }
+
+        h1, h2, .nav-link {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+        }
+
+        /* Header con estilo degradado */
+        .hero {
+            background: linear-gradient(135deg, var(--primario), var(--secundario));
+            color: white;
+            padding: 80px 0;
+            border-radius: 0 0 50px 50px;
+            margin-bottom: 50px;
+        }
+
+        /* Tarjetas de Proyectos */
+        .card-proyecto {
+            border: none;
+            border-radius: 20px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            background: white;
+            height: 100%;
+        }
+
+        .card-proyecto:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(108, 92, 231, 0.2);
+        }
+
+        .categoria-tag {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--primario);
+            font-weight: 700;
+        }
+
+        .btn-ver {
+            background-color: var(--primario);
+            color: white;
+            border-radius: 10px;
+            padding: 8px 20px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn-ver:hover {
+            background-color: var(--secundario);
+            color: white;
+        }
+
+        /* Footer discreto */
+        footer {
+            padding: 40px 0;
+            font-size: 0.9rem;
+            color: #b2bec3;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero text-center">
+        <div class="container">
+            <h1 class="display-3">¡Hola, soy Nina! 👋</h1>
+            <p class="lead">Este es mi espacio digital donde guardo mis mejores trabajos de 7mo grado.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="row g-4">
+            
+            <div class="col-md-4">
+                <div class="card card-proyecto p-4">
+                    <span class="categoria-tag">Ciencias Naturales</span>
+                    <h3 class="mt-2">El Sistema Solar</h3>
+                    <p>Una investigación sobre los planetas gaseosos y sus lunas. ¡Incluye fotos de mi maqueta!</p>
+                    <div class="mt-auto">
+                        <a href="#" class="btn-ver">Explorar</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card card-proyecto p-4">
+                    <span class="categoria-tag">Lengua</span>
+                    <h3 class="mt-2">Antología de Cuentos</h3>
+                    <p>Escribí tres cuentos de suspenso inspirados en la literatura clásica. ¡Cuidado con el final!</p>
+                    <div class="mt-auto">
+                        <a href="#" class="btn-ver">Leer cuentos</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card card-proyecto p-4">
+                    <span class="categoria-tag">Arte / Plástica</span>
+                    <h3 class="mt-2">Estilo Pop Art</h3>
+                    <p>Mis dibujos digitales inspirados en Andy Warhol usando colores vibrantes.</p>
+                    <div class="mt-auto">
+                        <a href="#" class="btn-ver">Ver galería</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="text-center">
+        <div class="container">
+            <hr>
+            <p>Hecho con ❤️ por Nina - 2026<br>
+            <small>Espacio de aprendizaje y crecimiento escolar.</small></p>
+        </div>
+    </footer>
+
+</body>
+</html>
